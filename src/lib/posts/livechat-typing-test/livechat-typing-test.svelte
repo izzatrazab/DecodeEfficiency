@@ -197,6 +197,12 @@
 				contenteditable
 				spellcheck="false"
 				autocapitalize="none"
+				autocorrect="off"
+				autocomplete="off"
+				writingsuggestions="false"
+				data-gramm="false"
+				data-gramm_editor="false"
+				data-enable-grammarly="false"
 				class={correct ? 'correct' : 'typo'}
 				bind:innerText={input}
 				oninput={start ? (e) => onInput(e) : (e) => detectStart(e)}
