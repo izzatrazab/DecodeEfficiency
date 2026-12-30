@@ -1,6 +1,6 @@
 <script>
-	import Card from '$lib/components/card.svelte';
-	import Chips from '$lib/components/chips.svelte';
+	import Card from '#lib/components/card.svelte';
+	import Chips from '#lib/components/chips.svelte';
 
 	let { data } = $props();
 </script>

@@ -1,10 +1,10 @@
 <script>
-	import Title from '$lib/components/title.svelte';
+	import Title from '#lib/components/title.svelte';
 	import { setContext } from 'svelte';
 	
 	/**
 	 * @typedef {Object} Props
-	 * @property {any} data - import type { Post } from '$lib/types'
+	 * @property {any} data - import type { Post } from '#lib/types.ts'
 	 */
 
 	/** @type {Props} */

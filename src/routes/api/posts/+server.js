@@ -1,6 +1,6 @@
 import { json } from '@sveltejs/kit';
-import { list } from '$lib/posts/posts';
-import { dev } from '$app/environment';
+import { list } from '#lib/posts/posts.js';
+import { dev } from '$app/env';
 import fs from 'fs';
 import path from 'path';
 

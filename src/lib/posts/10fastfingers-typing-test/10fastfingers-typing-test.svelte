@@ -1,7 +1,7 @@
 <script>
 
 	import randomWords from 'random-words';
-	import IconReload from '$lib/logo/reload.svelte'
+	import IconReload from '#lib/logo/reload.svelte'
 	import { onMount } from 'svelte';
 
 	let words = $state([])
@@ -53,7 +53,7 @@
 		<input type="text" style=" max-width: 400px"
 		bind:value={input}
 		onkeydown={(event) => onKeydown(event)}
-		oninput={start ? (event) => onInput(event) : detectStart()}
+		oninput={(event) => (start ? onInput(event) : detectStart())}
 		/>
 		<button class="secondary">{sec}</button>
 		<button class="primary">

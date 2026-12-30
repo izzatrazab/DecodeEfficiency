@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit'
-import {list } from '$lib/posts/posts'
+import {list } from '#lib/posts/posts.js'
 const directories = list
 const categories = ['clone','sveltekit' , 'svelte' , 'css']
 

@@ -1,5 +1,5 @@
 <script>
-    import {categories} from '$lib/types'
+    import {categories} from '#lib/types.ts'
 </script>
 
 <svelte:head>

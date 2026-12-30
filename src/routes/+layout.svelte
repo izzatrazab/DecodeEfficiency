@@ -1,6 +1,6 @@
 <script>
-	import Github from '$lib/logo/github.svelte';
-	import { categories } from '$lib/types';
+	import Github from '#lib/logo/github.svelte';
+	import { categories } from '#lib/types.ts';
 	// import '@picocss/pico/css/pico.jade.min.css';
 	// import '@picocss/pico/css/pico.lime.min.css';
 	// import '@picocss/pico/css/pico.min.css';

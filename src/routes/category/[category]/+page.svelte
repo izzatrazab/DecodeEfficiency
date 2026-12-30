@@ -1,13 +1,13 @@
 <script>
-	import Card from '$lib/components/card.svelte'
-	import Chips from '$lib/components/chips.svelte'
-	import {page} from '$app/stores'
+	import Card from '#lib/components/card.svelte'
+	import Chips from '#lib/components/chips.svelte'
+	import {page} from '$app/state'
 	let { data } = $props();
 	
 </script>
 
 <svelte:head />
-	<h1>Category: {$page.params.category}</h1>
+	<h1>Category: {page.params.category}</h1>
 <section>
 	{#each data.posts as datum}
 		<Card

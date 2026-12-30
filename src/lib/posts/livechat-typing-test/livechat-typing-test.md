@@ -14,8 +14,8 @@ published: true
 ---
 
 <script>
-	import image01 from '$lib/posts/livechat-typing-test/LiveChat typing test.png';
-	import gif01 from '$lib/posts/livechat-typing-test/word transition right to left.gif';
+	import image01 from '#lib/posts/livechat-typing-test/LiveChat typing test.png';
+	import gif01 from '#lib/posts/livechat-typing-test/word transition right to left.gif';
 </script>
 
 This project is inspired by a __[typing speed test by LiveChat](https://www.livechat.com/typing-speed-test/#/)__.
