@@ -1,7 +1,7 @@
 <script>
 	import Title from '#lib/components/title.svelte';
 	import { setContext } from 'svelte';
-	
+
 	/**
 	 * @typedef {Object} Props
 	 * @property {any} data - import type { Post } from '#lib/types.ts'
@@ -11,10 +11,10 @@
 	let { data } = $props();
 	let reload = $state({});
 
-	setContext('reload', { reloadComponent })
+	setContext('reload', { reloadComponent });
 
-	function reloadComponent(){
-		reload = {}
+	function reloadComponent() {
+		reload = {};
 	}
 </script>
 

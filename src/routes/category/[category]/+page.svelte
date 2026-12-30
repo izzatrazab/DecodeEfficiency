@@ -1,13 +1,12 @@
 <script>
-	import Card from '#lib/components/card.svelte'
-	import Chips from '#lib/components/chips.svelte'
-	import {page} from '$app/state'
+	import Card from '#lib/components/card.svelte';
+	import Chips from '#lib/components/chips.svelte';
+	import { page } from '$app/state';
 	let { data } = $props();
-	
 </script>
 
 <svelte:head />
-	<h1>Category: {page.params.category}</h1>
+<h1>Category: {page.params.category}</h1>
 <section>
 	{#each data.posts as datum}
 		<Card
@@ -15,17 +14,17 @@
 			description={datum.description}
 			slug={datum.slug}
 			--card-background="red"
-		> 
+		>
 			{#snippet thumbnail()}
-						<img  src="{datum.thumbnail}" alt="" style="border-radius: inherit;">
-					{/snippet} 
+				<img src={datum.thumbnail} alt="" style="border-radius: inherit;" />
+			{/snippet}
 			{#snippet chip()}
-						<Chips arr={datum.categories} />
-					{/snippet}
+				<Chips arr={datum.categories} />
+			{/snippet}
 		</Card>
 	{/each}
 	{#if data.posts.length === 0}
-	<p>Sorry, there is no project yet in this category</p>
+		<p>Sorry, there is no project yet in this category</p>
 	{/if}
 </section>
 

@@ -1,5 +1,5 @@
 <script>
-	import Chip from './chip.svelte'
+	import Chip from './chip.svelte';
 	let { arr = [] } = $props();
 </script>
 

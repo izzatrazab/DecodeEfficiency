@@ -7,7 +7,7 @@
 
 <svelte:head>
 	<title>Decode Efficiency</title>
-	<meta name="google-adsense-account" content="ca-pub-3723871799636182">
+	<meta name="google-adsense-account" content="ca-pub-3723871799636182" />
 </svelte:head>
 <section>
 	{#each data.posts as datum}
@@ -18,21 +18,19 @@
 			--card-background="red"
 		>
 			{#snippet thumbnail()}
-						<img
-					
-					src={datum.thumbnail}
-					alt=""
-					style="border-radius: inherit;"
-				/>
-					{/snippet}
+				<img src={datum.thumbnail} alt="" style="border-radius: inherit;" />
+			{/snippet}
 			{#snippet chip()}
-						<Chips arr={datum.categories}  />
-					{/snippet}
+				<Chips arr={datum.categories} />
+			{/snippet}
 		</Card>
 	{/each}
 	<div>
-	<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3723871799636182"
-     crossorigin="anonymous"></script>
+		<script
+			async
+			src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3723871799636182"
+			crossorigin="anonymous"
+		></script>
 	</div>
 </section>
 

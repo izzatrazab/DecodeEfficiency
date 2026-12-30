@@ -1,7 +1,7 @@
 {
-    "editor.tokenColorCustomizations": {
-        "comments": "",
-        "textMateRules": []
-    },
-    "editor.formatOnSave": true
+	"editor.tokenColorCustomizations": {
+		"comments": "",
+		"textMateRules": []
+	},
+	"editor.formatOnSave": true
 }

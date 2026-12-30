@@ -1,8 +1,4 @@
-<svg
-	id="_x32_"
-	viewBox="0 0 512 512"
-	xml:space="preserve"
->
+<svg id="_x32_" viewBox="0 0 512 512" xml:space="preserve">
 	<style>
 		.st0 {
 			fill: var(--pico-primary-inverse);

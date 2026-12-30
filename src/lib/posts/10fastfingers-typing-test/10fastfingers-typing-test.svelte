@@ -1,19 +1,18 @@
 <script>
-
 	import randomWords from 'random-words';
-	import IconReload from '#lib/logo/reload.svelte'
+	import IconReload from '#lib/logo/reload.svelte';
 	import { onMount } from 'svelte';
 
-	let words = $state([])
-	let curWord = ''
-	let start = $state(false)
-	let sec = $state(60)
-	let input = $state('')
+	let words = $state([]);
+	let curWord = '';
+	let start = $state(false);
+	let sec = $state(60);
+	let input = $state('');
 
-	onMount(()=>{
-		words = randomWords(200)
+	onMount(() => {
+		words = randomWords(200);
 		curWord = [0];
-	})
+	});
 
 	function countDown() {
 		let timer = setInterval(() => {
@@ -25,21 +24,18 @@
 		}, 1000);
 	}
 
-	function detectStart(){
+	function detectStart() {
 		start = true;
 		countDown();
 	}
 
-	function onKeydown(e){
-		if(e.key === 'Enter')
-			e.preventDefault()
+	function onKeydown(e) {
+		if (e.key === 'Enter') e.preventDefault();
 	}
-	function onInput(e){
+	function onInput(e) {
 		console.log(e.data);
 		// console.log(input)
 	}
-
-
 </script>
 
 <section class="container">
@@ -50,14 +46,16 @@
 	</div>
 	{input}
 	<div class="input-field">
-		<input type="text" style=" max-width: 400px"
-		bind:value={input}
-		onkeydown={(event) => onKeydown(event)}
-		oninput={(event) => (start ? onInput(event) : detectStart())}
+		<input
+			type="text"
+			style=" max-width: 400px"
+			bind:value={input}
+			onkeydown={(event) => onKeydown(event)}
+			oninput={(event) => (start ? onInput(event) : detectStart())}
 		/>
 		<button class="secondary">{sec}</button>
 		<button class="primary">
-			<IconReload/>
+			<IconReload />
 		</button>
 	</div>
 </section>
@@ -69,7 +67,7 @@
 		margin-bottom: 8px;
 	}
 
-	.test-words > span{
+	.test-words > span {
 		display: inline-block;
 	}
 	.input-field {
@@ -87,8 +85,8 @@
 	}
 	button.primary {
 		padding: 10px;
-        height: 56px;
-        width: 56px;
+		height: 56px;
+		width: 56px;
 		aspect-ratio: 1;
 	}
 </style>

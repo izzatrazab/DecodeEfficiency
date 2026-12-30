@@ -1,15 +1,15 @@
 ---
 title: 'LiveChat Typing Test'
 meta:
-- {name: description, content: 'Typing Test'}
-- {name: keywords, content: 'typing test, learn by cloning app, countdown, randomWords pakcage'}
+  - { name: description, content: 'Typing Test' }
+  - { name: keywords, content: 'typing test, learn by cloning app, countdown, randomWords pakcage' }
 description: 'Inspired by LiveChat typing test.'
 date: '2023-11-24'
 categories:
-- sveltekit
-- svelte
-- clone
-- css
+  - sveltekit
+  - svelte
+  - clone
+  - css
 published: true
 ---
 
@@ -18,19 +18,20 @@ published: true
 	import gif01 from '#lib/posts/livechat-typing-test/word transition right to left.gif';
 </script>
 
-This project is inspired by a __[typing speed test by LiveChat](https://www.livechat.com/typing-speed-test/#/)__.
+This project is inspired by a **[typing speed test by LiveChat](https://www.livechat.com/typing-speed-test/#/)**.
 
  <figure>
 <img alt="LiveChat Typing Test screenshot" src={image01} />
   <figcaption>Screenshot of Typing Speed Test by LiveChat</figcaption>
-</figure> 
-
+</figure>
 
 ## Interface Design
-- __[PicoCSS](https://picocss.com/)__ and some customized CSS
+
+- **[PicoCSS](https://picocss.com/)** and some customized CSS
 
 ## Countdown Timer
-- __setInterval__ function with an interval of 1000 milliseconds (1 second)
+
+- **setInterval** function with an interval of 1000 milliseconds (1 second)
 - starts when a player starts typing (detected using keyboardEventHandler)
 - in each interval, a variable with initial value of 60 will decrements by 1
 - at value of 0 the interval will be terminated
@@ -41,13 +42,14 @@ This project is inspired by a __[typing speed test by LiveChat](https://www.live
 - <img alt="word transition from right to left" src={gif01}/>
 
 Two types of event handler is used for the `<span>` element:
-	
+
 1. KeyboardEventHandler, `on:keydown`:
-	- detect player starts typing
-	- modify the events of hitting <kbd>Enter</kbd> or <kbd>Space</kbd> key
-		- when `Input` is empty, hitting <kbd>Enter</kbd> and <kbd>Space</kbd> key should not register `Input` value as answer.
-	<!-- - count total key pressed -->
+   - detect player starts typing
+   - modify the events of hitting <kbd>Enter</kbd> or <kbd>Space</kbd> key
+     - when `Input` is empty, hitting <kbd>Enter</kbd> and <kbd>Space</kbd> key should not register `Input` value as answer.
+
+    <!-- - count total key pressed -->
 
 2. FormEventHandler, `on:input`:
-	- detect registered words and check for correctness
-	- count total correct key pressed
+   - detect registered words and check for correctness
+   - count total correct key pressed

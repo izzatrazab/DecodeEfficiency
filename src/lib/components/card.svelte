@@ -9,18 +9,12 @@
 	 */
 
 	/** @type {Props} */
-	let {
-		title = '',
-		description = '',
-		slug = '',
-		thumbnail,
-		chip
-	} = $props();
+	let { title = '', description = '', slug = '', thumbnail, chip } = $props();
 </script>
 
 <a href="/{slug}">
-	<article class='card'>
-		<div id="thumbnail" >
+	<article class="card">
+		<div id="thumbnail">
 			{@render thumbnail?.()}
 		</div>
 		<hgroup>
@@ -42,26 +36,26 @@
 	}
 	article {
 		aspect-ratio: 1;
-		transition: all .2s !important;
+		transition: all 0.2s !important;
 		width: 280px;
 		margin: 0;
 	}
 
-	hgroup > h5{
+	hgroup > h5 {
 		overflow: hidden;
 	}
-	hgroup > p{
+	hgroup > p {
 		height: 3em;
 	}
 	a:focus article,
-	article:hover{
+	article:hover {
 		text-decoration: none;
 		transform: scale(1.04);
 		border-style: solid;
 		/* border-color: var(--pico-dropdown-border); */
 	}
 
-	#thumbnail{
+	#thumbnail {
 		aspect-ratio: 16/9;
 		margin: -1rem -1rem 1rem -1rem;
 		border-radius: inherit;

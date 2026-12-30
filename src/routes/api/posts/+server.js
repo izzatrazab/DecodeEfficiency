@@ -6,9 +6,9 @@ import path from 'path';
 
 // Function to check if a file exists
 function fileExists(filePath) {
- // Construct the full path to the file
- const fullPath = path.join(process.cwd(), 'static', filePath);
- return fs.existsSync(fullPath);
+	// Construct the full path to the file
+	const fullPath = path.join(process.cwd(), 'static', filePath);
+	return fs.existsSync(fullPath);
 }
 
 const postsNameList = list;
@@ -20,9 +20,9 @@ async function getPosts() {
 			const file = await import(`../../../lib/posts/${dir}/${dir}.md`);
 			let thumbnail = `/posts/thumbnails/${dir}-thumbnail.png`;
 
-            if(dev && !fileExists(thumbnail)){
-                thumbnail = `/posts/thumbnails/no-image.png`
-            }
+			if (dev && !fileExists(thumbnail)) {
+				thumbnail = `/posts/thumbnails/no-image.png`;
+			}
 
 			if (file && typeof file === 'object' && 'metadata' in file) {
 				const metadata = file.metadata;
